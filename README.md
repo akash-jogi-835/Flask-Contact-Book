@@ -37,7 +37,8 @@ Month4/
 ```
 
 ## Screenshots
-![<img width="1920" height="941" alt="image" src="https://github.com/user-attachments/assets/e6f6d5c8-974f-4657-b9b4-ca6b7c2c4d24" />](screenshot.png)
+<img width="1920" height="941" alt="image" src="https://github.com/user-attachments/assets/c7556cd5-8db3-424c-8abd-a759fd20d8bb" />
+
 
 ## Customization
 - You can further style the UI by editing the CSS in the HTML templates.
@@ -45,4 +46,5 @@ Month4/
 
 ## License
 This project is open source and free to use for any purpose.
+
 
